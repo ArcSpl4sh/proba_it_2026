@@ -1,3 +1,6 @@
+img {
+  display: block;
+}
 .navbar {
   border-radius: 0px 0px 1.5rem 1.5rem;
   width: 100vw;
@@ -20,7 +23,6 @@
   font-weight: 700;
   font-style: Bold;
   font-size: 30px;
-  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
 }
@@ -38,7 +40,6 @@
   font-weight: 600;
   font-style: SemiBold;
   font-size: 24px;
-  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
   color: #ffffff;
@@ -61,7 +62,7 @@
 .selfie-stick-image {
   position: absolute;
   width: 35rem;
-  height: 4 0rem;
+  height: 40rem;
   right: 0rem;
   bottom: 0rem;
 }
@@ -75,6 +76,7 @@
 }
 
 .Register-container {
+  align-items: center;
   display: flex;
   flex-direction: column;
   z-index: 1;
@@ -88,24 +90,62 @@
 }
 
 .register-title {
-    font-family: Montserrat;
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 36px;
-    leading-trim: NONE;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: center;
-    vertical-align: middle;
-
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
 }
 .register-content {
-    font-family: Montserrat;
-    font-weight: 500;
-    font-style: Medium;
-    font-size: 16px;
-    leading-trim: NONE;
-    line-height: 100%;
-    letter-spacing: 0%;
-    vertical-align: middle;
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.form-container {
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border-bottom: 0.1rem solid #ffffff;
+  width: 70%;
+}
+
+.register-button {
+  color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.2rem;
+  font-family: Montserrat;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 2.5rem;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%; 
+  text-align: center;
+  vertical-align: middle;
+}
+
+.register-text {
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.form-image {
+  width:2rem;
+  height:2rem;
 }
