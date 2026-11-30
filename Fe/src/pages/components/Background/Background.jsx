@@ -5,10 +5,10 @@ import people from "./people.png";
 
 export default function Background() {
     return (
-        <>
-        <img src={turtle} alt="Turtle" className="turtle-image"/>
-        <img src={selfiestick} alt="Selfie Stick" className="selfie-stick-image"/>
-        <img src={people} alt="People" className="people-image"/>
-        </>
+        <div className="background-container">
+            <img src={turtle} alt="Turtle" className="turtle-image"/>
+            <img src={selfiestick} alt="Selfie Stick" className="selfie-stick-image"/>
+            <img src={people} alt="People" className="people-image"/>
+        </div>
     );
 }

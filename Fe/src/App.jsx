@@ -1,17 +1,16 @@
-import { useState } from "react";
-import "./App.css";
-import SignUpPage from "./pages/sign_up/SignUp.jsx";
-import SignInPage from "./pages/sign_in/SignIn.jsx"
-import ForgotPassword from "./pages/sign_in/forgot_password/ForgotPassword.jsx"
+  
+  import "./App.css";
+  /*import Background from "./pages/components/Background/Background.jsx";
+  import HomeUnsigned from "./pages/home/HomeUnsigned.jsx";
+  */
+  import SignUpPage from "./pages/sign_up/SignUp.jsx"
+  function App() {
 
-function App() {
-  const [count, setCount] = useState(0);
+    return (
+      <div>
+        <SignUpPage />
+      </div>
+    );
+  }
 
-  return (
-    <div className="container">
-      <ForgotPassword />
-    </div>
-  );
-}
-
-export default App;
+  export default App;

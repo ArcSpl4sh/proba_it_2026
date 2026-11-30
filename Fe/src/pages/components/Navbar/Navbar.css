@@ -1,52 +1,44 @@
 .navbar-container {
-  border-radius: 0px 0px 1.5rem 1.5rem;
-  width: 100vw;
-  height: 10vh;
-  background-color: #2b4ed6;
+  background-color: #2B4ED6;
   display: flex;
   align-items: center;
-  flex-wrap: nowrap;
-  justify-content: space-around;
+  height: 10vh;
   box-shadow: 0px 1px 14px 0px #021B2C;
+  border-radius: 0rem 0rem 1rem 1rem;
+  justify-content: space-between;
 }
 
 .navbar-wrapper-1 {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
 }
 
-.navbar-text {
-  font-size: 2rem;
+.navbar-wrapper-text {
   font-family: Montserrat Alternates;
   font-weight: 700;
   font-style: Bold;
-  font-size: 30px;
+  font-size: 2rem;
+  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
-}
-
-.navbar-logo {
-  height: 3rem;
+  padding-left: 2rem;
+  padding-right: 1rem;
 }
 
 .navbar-wrapper-2 {
-  width: 60%;
+  display: flex;
+  justify-content: center;
+  margin-left: auto;
 }
 
-.navbar-content {
+.navbar-text {
   font-family: Montserrat;
   font-weight: 600;
   font-style: SemiBold;
-  font-size: 24px;
+  font-size: 1.5rem;
+  leading-trim: NONE;
   line-height: 100%;
   letter-spacing: 0%;
-  color: #ffffff;
+  margin-left: 2.5rem;
+  margin-right: 2.5rem;
 }
-
-.bordered-navbar-text {
-  border: 2px solid #ffffff;
-  border-radius: 0.2rem;
-  padding: 0.5rem;
-}
-/* Pentru border adauga clasa bordered-navbar-text */

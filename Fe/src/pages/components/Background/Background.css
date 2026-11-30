@@ -1,23 +1,34 @@
-.turtle-image {
-  height: 25vw;
-  width: 48vh;
+.background-container {
   position: absolute;
-  left: 13vw;
-  top: 15vh;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.background-container img {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none; 
+}
+
+.turtle-image {
+  top: 5%;
+  left: 15%;
+  width: 22.5%;
 }
 
 .selfie-stick-image {
-  position: absolute;
-  width: 35vw;
-  height: 80vh;
-  right: 0;
-  bottom: 0;
+  top: 10%;
+  right: 0%;
+  width: 40%;
+  height: 90%;
 }
 
 .people-image {
-  position: absolute;
-  width: 62.5vw;
-  height: 32vh;
-  bottom: 0;
-  left: 5vw;
+  bottom: 0%;
+  left: 35%;
+  transform: translateX(-50%);
+  width: 60%;
 }
