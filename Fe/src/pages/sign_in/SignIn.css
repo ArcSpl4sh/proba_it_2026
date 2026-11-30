@@ -1,0 +1,70 @@
+.login-container {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 4px 10px 5px #00000040;
+    border-radius: 1rem;
+    width: 30%;
+    height: 65%;
+    z-index: 10;
+    background-color: #2B4ED6;
+    position: absolute;
+    left: 35%;
+    top: 20%;
+    align-items: center;
+    justify-content: center;
+}
+
+.title {
+    margin-top: 3rem;
+}
+
+.title-text {
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 1rem;
+}
+
+
+.form-wrapper {
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.form-text {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-left: 1rem;
+}
+
+.login-button {
+    margin-top: 3rem;
+    box-shadow: 4px 7px 10px 0px #00000026;
+    border-radius: 0.5rem;
+    width: 50%;
+    height: 10%;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #ffffff;
+    margin-bottom: 2rem;
+}

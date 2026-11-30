@@ -1,0 +1,23 @@
+.turtle-image {
+  height: 25vw;
+  width: 48vh;
+  position: absolute;
+  left: 13vw;
+  top: 15vh;
+}
+
+.selfie-stick-image {
+  position: absolute;
+  width: 35vw;
+  height: 80vh;
+  right: 0;
+  bottom: 0;
+}
+
+.people-image {
+  position: absolute;
+  width: 62.5vw;
+  height: 32vh;
+  bottom: 0;
+  left: 5vw;
+}

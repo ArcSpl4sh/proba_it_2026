@@ -15,3 +15,8 @@ p {
 button {
   background-color: #322E33;
 }
+
+
+img {
+  display: block;
+}

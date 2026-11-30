@@ -1,81 +1,7 @@
-img {
-  display: block;
-}
-.navbar {
-  border-radius: 0px 0px 1.5rem 1.5rem;
-  width: 100vw;
-  height: 10vh;
-  background-color: #2b4ed6;
-  display: flex;
-  align-items: center;
-  flex-wrap: nowrap;
-  justify-content: space-around;
-}
-.navbar-container {
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-}
-
-.navbar-container-text {
-  font-size: 2rem;
-  font-family: Montserrat Alternates;
-  font-weight: 700;
-  font-style: Bold;
-  font-size: 30px;
-  line-height: 100%;
-  letter-spacing: 0%;
-}
-
-.navbar-logo {
-  height: 3rem;
-}
-
-.navbar-div {
-  width: 60%;
-}
-
-.navbar-content {
-  font-family: Montserrat;
-  font-weight: 600;
-  font-style: SemiBold;
-  font-size: 24px;
-  line-height: 100%;
-  letter-spacing: 0%;
-  color: #ffffff;
-}
-
-.register {
-  padding: 0.5rem;
-  border: 0.1rem solid #ffffff;
-  border-radius: 0.2rem;
-}
-
-.turtle-image {
-  height: 30rem;
-  width: 30rem;
-  position: absolute;
-  left: 10rem;
-  top: 8rem;
-}
-
-.selfie-stick-image {
-  position: absolute;
-  width: 35rem;
-  height: 40rem;
-  right: 0rem;
-  bottom: 0rem;
-}
-
-.people-image {
-  position: absolute;
-  width: 75rem;
-  height: 20rem;
-  bottom: 0rem;
-  left: 0rem;
-}
-
-.Register-container {
+.register-container {
+  border-radius: 1rem;
+  width: 35vw;
+  height: 75vh;
   align-items: center;
   display: flex;
   flex-direction: column;
@@ -84,12 +10,13 @@ img {
   justify-content: center;
   position: absolute;
   top: 50%;
-  left: 50%;
+  left: 52%;
   transform: translate(-50%, -50%);
   box-shadow: 0px 4px 10px 5px #00000040;
 }
 
 .register-title {
+  padding-bottom: 4rem;
   font-family: Montserrat;
   font-weight: 700;
   font-style: Bold;
@@ -99,6 +26,7 @@ img {
   text-align: center;
   vertical-align: middle;
 }
+
 .register-content {
   font-family: Montserrat;
   font-weight: 500;
@@ -109,13 +37,13 @@ img {
   vertical-align: middle;
 }
 
-.form-container {
+.form-wrapper {
   padding: 1.5rem;
   display: flex;
   align-items: center;
-  justify-content: space-around;
+  justify-content: flex-start;
   border-bottom: 0.1rem solid #ffffff;
-  width: 70%;
+  width: 60%;
 }
 
 .register-button {
@@ -145,7 +73,17 @@ img {
   letter-spacing: 0%;
   vertical-align: middle;
 }
-.form-image {
+
+.form-icon {
   width:2rem;
   height:2rem;
+  padding-right: 2rem;
+}
+
+.register-button {
+  margin-top: 3rem;
+  box-shadow: 4px 7px 10px 0px #00000026;
+  border-radius: 0.5rem;
+  width: 50%;
+  height: 10%;
 }
