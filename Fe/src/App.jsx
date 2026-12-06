@@ -1,12 +1,14 @@
   import "./App.css";
   import SignUpPage from "./pages/sign_up/SignUp.jsx"
   import SignInPage from "./pages/sign_in/SignIn.jsx"
+  import HomeSignedPage from "./pages/home/HomeSigned.jsx";
+  import HomeUnsignedPage from "./pages/home/HomeUnsigned.jsx";
 
   function App() {
 
     return (
       <div className="container">
-        <SignInPage />
+        <HomeUnsignedPage />
       </div>
     );
   }
