@@ -1,0 +1,32 @@
+.input-wrapper {
+    height: 10%;
+    width: 80%;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #ffffff;
+    padding: 5px;
+}
+
+input {
+    height: 50%;
+    width: 80%;
+    border: none;
+    background: none;
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 1rem;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #ffffff; 
+}
+
+.input-wrapper > img {
+    height: 50%;
+}
+
+input::placeholder {
+    color: white;
+}

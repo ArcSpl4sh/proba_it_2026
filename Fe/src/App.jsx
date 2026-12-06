@@ -1,14 +1,12 @@
-  
   import "./App.css";
-  /*import Background from "./pages/components/Background/Background.jsx";
-  import HomeUnsigned from "./pages/home/HomeUnsigned.jsx";
-  */
   import SignUpPage from "./pages/sign_up/SignUp.jsx"
+  import SignInPage from "./pages/sign_in/SignIn.jsx"
+
   function App() {
 
     return (
-      <div>
-        <SignUpPage />
+      <div className="container">
+        <SignInPage />
       </div>
     );
   }
