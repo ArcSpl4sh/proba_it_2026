@@ -1,0 +1,21 @@
+body {
+    background-image: url("./Bg_Desktop.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    z-index: -1;
+}
+
+@media (max-width: 1180px) {
+    body {
+        background-image: url("./Bg_Mediu.png");
+        
+    }
+}
+
+@media (max-width: 440px) {
+    body {
+        background-image: url("./Bg_Mobil.png");
+    }
+}

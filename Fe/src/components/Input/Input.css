@@ -1,0 +1,23 @@
+.input-wrapper {
+    height: 2rem;
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #ffffff;
+
+}
+
+input {
+    height: 60%;
+    width: 60%;
+    background: none;
+    border: none;
+}
+
+input::placeholder {
+    color: #ffffff;
+}
+
+.input-image {
+    height: 70%;
+}
