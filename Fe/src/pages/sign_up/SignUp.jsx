@@ -24,13 +24,13 @@ export default function SignUpPage() {
             <div className="signup-stage">
                 <Background />
                 <form className="signup-card">
-                  <h2 className="title">Pregatit sa devii influencer IT?</h2>
+                  <h2 className="signup-title">Pregatit sa devii influencer IT?</h2>
                   <Input text="Full Name" image={person} setThing={setRememberName}/>
                   <Input text="Telephone" image={phone} setThing={setRememberPhone}/>
                   <Input text="E-mail" image={mail} setThing={setRememberMail}/>
                   <Input text="Password" image={lock} setThing={setRememberPassword}/>
                   <Input text="Confirm Password" image={lock} setThing={setRememberName}/>
-                  <button>
+                  <button className="signup-button">
                     Sign Up
                   </button>
                 </form>

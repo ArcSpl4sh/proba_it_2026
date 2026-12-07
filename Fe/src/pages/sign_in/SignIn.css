@@ -13,7 +13,7 @@
     justify-content: center;
 }
 
-.title {
+.signin-title {
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
@@ -25,7 +25,7 @@
     vertical-align: middle;
 }
 
-.title-text {
+.signin-title-text {
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
@@ -38,7 +38,7 @@
     margin-bottom: 10rem;
 }
 
-.text {
+.signin-text {
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
@@ -55,7 +55,7 @@
     margin-top: 2rem;
 }
 
-button {
+.signin-button {
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
@@ -69,7 +69,7 @@ button {
     border-radius: 1rem;
 }
 
-span {
+.signin-span {
     color: #4469FF;
     font-family: Montserrat;
     font-weight: 700;
@@ -87,7 +87,7 @@ span {
     text-decoration-skip-ink: auto;
 }
 
-.text-1 {
+.signin-text-1 {
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;

@@ -5,10 +5,10 @@ import Socials from "../components/Socials/Socials.jsx";
 
 export default function HomeSignedPage() {
     return (
-        <div className="container">
+        <div>
             <Navbar />
-            <img src={homepage} clasName="background-image" />
-            <div className="background-text">
+            <img src={homepage} clasName="signedin-homepage-background-image" />
+            <div className="signedin-homepage-background-wrapper">
                 <p>Ai intrat in cont! Hatz cu vlog</p>
             </div>
             <Socials />

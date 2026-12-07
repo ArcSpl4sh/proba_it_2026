@@ -5,10 +5,10 @@ import Socials from "../components/Socials/Socials.jsx";
 
 export default function HomeUnsignedPage() {
     return (
-        <div className="container">
+        <div>
             <Navbar />
-            <img src={homepage} clasName="background-image" />
-            <div className="background-text">
+            <img src={homepage} clasName="unsgined-homepage-background-image" />
+            <div className="unsigned-homepage-background-wrapper">
                 <p>Bine ai venit pe platforma de vloguri a</p>
                 <p>departamentului de IT!</p>
             </div>

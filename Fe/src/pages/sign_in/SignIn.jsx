@@ -12,16 +12,16 @@ export default function SignInPage(){
     const [rememberpassword, setRememberPassword] = useState()
 
     return (
-        <div className="container">
+        <div className="signin-container">
             <Navbar />
             <Background />
-            <form className="signin-container">
-                <p className="title">Bine ai revenit</p>
-                <p clasName="title-text">influencer IT!</p>
+            <form className="signin-wrapper">
+                <p className="signin-title">Bine ai revenit</p>
+                <p clasName="signin-title-text">influencer IT!</p>
 
-                <button >Log In</button>
-                <a className="text">Forgot password</a>
-                <a className="text-1">No account?Press here to <span>sign up</span>.</a>
+                <button classname="signin-button">Log In</button>
+                <a className="signin-text">Forgot password</a>
+                <a className="signin-text-1">No account?Press here to <span classsName="signin-span">sign up</span>.</a>
             </form>
         </div>
     );

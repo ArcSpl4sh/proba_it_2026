@@ -5,7 +5,7 @@ export default function Navbar() {
         <div className="navbar-container">
             <div className="navbar-wrapper-1">
                 <p className="navbar-wrapper-text">Vlog</p>
-                <img src={logo} className="logo" />
+                <img src={logo} />
             </div>
             <div className="navbar-wrapper-2">
                 <p className="navbar-text">Search</p>
