@@ -1,13 +1,14 @@
 Proba IT 2026 VLOG IT
 Autor: Dima Cristian
 
-La momentul scrierii documentului nimic nu merge, but Imma give it a try.
+Pentru Fe folositi `npm run VLOG` si pt backend `npm run Sall`
 
-Am intalnit probleme peste tot, momentan doar in fron end ca nici nu m-am apucat de Backend, si acestea sunt cateva dintre ele:
-Am uitat cum functioneaza flexbox-ul si a fost nevoie de o gramada de googlging si deranjat saracu mentor, Pianistul.
+
+La momentul scrierii documentului ~~nimic~~ majoritatea lucrurilor nu functioneaza, but Imma give it a try.
+
+Am uitat cum functioneaza flexbox-ul si a fost nevoie de o gramada de googlging ,folosit Gemini si deranjat saracu mentor, Pianistul.
 Nush momentan cum sa schimb de la SignInPage la forgot password frfr.
-Rutele sunt momentan o bataie de cap.
-Styling-ul e al drq, mai ales ca am aflat ca nu ar trb sa ai clase cu ac. nume in fisiere diferite pt ca daca le dai import si folosesti functia asociata o sa ai probleme la stilizare.
-Si am uitat restu, da o gramada de probleme.
+~~Rutele sunt momentan o bataie de cap.~~ Am ales scaunul de cuck si acuma incerc sa inteleg codul, not too hard, just too much at once.
+O gramada de probleme, majoritatea la frontend ca nu pot sta in scaunul de cuck si mai ales ca mai inteleg cv pe acolo, multe batai de cap.
 O sa fac edit-uri la README pe parcurs, zic ca merge pana la 23:59.
 Pwp

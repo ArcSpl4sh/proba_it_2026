@@ -9,7 +9,7 @@
 
     return (
       <div className="container">
-        <Profile />
+        <HomeUnsignedPage />
       </div>
     );
   }
