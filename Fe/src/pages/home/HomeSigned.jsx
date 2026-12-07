@@ -1,18 +1,17 @@
 import "./HomeSigned.css";
 import Navbar from "../components/Navbar/Navbar.jsx";
-import Background from "../components/Background/Background.jsx";
+import homepage from "../../assets/homepage_nelogat.png";
+import Socials from "../components/Socials/Socials.jsx";
 
 export default function HomeSignedPage() {
     return (
         <div className="container">
             <Navbar />
-            <Background />
-            <div className="background-div">
-
+            <img src={homepage} clasName="background-image" />
+            <div className="background-text">
+                <p>Ai intrat in cont! Hatz cu vlog</p>
             </div>
-            <div className="">
-
-            </div>
+            <Socials />
         </div>
     );
 }
